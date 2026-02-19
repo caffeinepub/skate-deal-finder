@@ -1,0 +1,20 @@
+{
+  "frontend/src/App.tsx": "Main application component rendering the header, brand directory page, and footer in a flex layout.",
+  "frontend/src/pages/ProductListingPage.tsx": "Product listing page that displays all skating products in a responsive grid with category filtering and loading states.",
+  "frontend/src/components/ProductCard.tsx": "Product card component displaying product image with fallback placeholder, shop name badge, discount badge, product details with description, pricing, and a \"View Deal\" button that opens the product URL in a new tab with hover effects.",
+  "frontend/src/components/CategoryFilter.tsx": "Category filter component with buttons for All, Clothes, Trucks, Wheels, and Decks categories, including category icons.",
+  "frontend/src/components/Header.tsx": "Header component with flame icon and hero banner background, updated to display \"Skate Brands\" title and \"Discover Your Next Favorite\" tagline.",
+  "frontend/src/components/Footer.tsx": "Footer component with copyright notice and caffeine.ai attribution link, updated app identifier to \"skate-brands\".",
+  "frontend/src/hooks/useQueries.ts": "React Query hook that fetches products from external skateshop APIs via the skateshopApi service, supports category filtering and automatic refetching on mount and window focus.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring bold neon green primary color and orange secondary for skateboarding aesthetic in both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with skateboarding-inspired color tokens and design system settings.",
+  "frontend/src/services/skateshopApi.ts": "Service module that fetches skateboarding product data from external APIs with fallback to sample data, includes timeout handling and product transformation logic that now includes URL field for shop links.",
+  "frontend/src/data/sampleProducts.ts": "Sample skateboarding products dataset covering all categories with realistic pricing, descriptions, images, shop attribution, and shop URLs for each product from major brands like Santa Cruz, Thrasher, and Route One.",
+  "frontend/src/backend.d.ts": "TypeScript interface definitions for backend canister including Product type with optional shopName field, Category enum, and backend interface methods.",
+  "frontend/src/types/product.ts": "Extended Product type for frontend use that includes shop attribution and required product URL field for linking to shop pages.",
+  "frontend/src/types/brand.ts": "TypeScript interface defining the Brand type with id, name, description, and url fields.",
+  "frontend/src/data/brands.ts": "Static data file containing 12 popular skateboarding brands with their names, descriptions about what they stand for, and official website URLs.",
+  "frontend/src/components/BrandCard.tsx": "Brand card component displaying brand name, description, and a \"Visit Brand\" button that opens the brand's website in a new tab with skateboarding-inspired styling.",
+  "frontend/src/pages/BrandDirectoryPage.tsx": "Brand directory page rendering brand cards in a responsive grid layout with a \"Discover Random Brand\" button at the bottom that opens a random brand's website in a new tab.",
+  "frontend/index.html": "HTML entry point with updated page title \"Skate Brand Directory\"."
+}

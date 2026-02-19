@@ -1,0 +1,183 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Transform deal finder into brand directory with random discovery button",
+  "requirements": [
+    {
+      "id": "REQ-15",
+      "summary": "Replace product listing with brand directory displaying skateboarding brands as cards in grid layout",
+      "acceptanceCriteria": [
+        "Brand cards replace product cards in the main grid layout",
+        "Grid displays brands including Santa Cruz, Route One, Thrasher, Element, Baker, Zero, and Primitive",
+        "Cards use the existing skateboarding-inspired visual theme"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/data/brands.ts",
+          "operation": "create",
+          "description": "Create static brand data file containing skateboarding brand information including name, description, and official website URL for Santa Cruz, Route One, Thrasher, Element, Baker, Zero, Primitive, and other popular skateboarding brands"
+        },
+        {
+          "path": "frontend/src/types/brand.ts",
+          "operation": "create",
+          "description": "Define TypeScript interface for Brand type with fields for id, name, description, and url to ensure type safety across brand-related components"
+        },
+        {
+          "path": "frontend/src/components/BrandCard.tsx",
+          "operation": "create",
+          "description": "Create brand card component that displays brand name, description, and link, replacing ProductCard functionality with brand-specific UI while maintaining the skateboarding-inspired visual theme"
+        },
+        {
+          "path": "frontend/src/pages/BrandDirectoryPage.tsx",
+          "operation": "create",
+          "description": "Create brand directory page component that renders brand cards in a responsive grid layout, replacing ProductListingPage functionality"
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Display brand name and description on each brand card",
+      "acceptanceCriteria": [
+        "Each brand card shows the brand name prominently",
+        "Description appears underneath the brand name",
+        "Description explains the brand's identity and main focus areas"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BrandCard.tsx",
+          "operation": "modify",
+          "description": "Ensure brand card component displays brand name prominently at the top and description text underneath explaining what the brand stands for and their main focus areas"
+        }
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "summary": "Add clickable link to each brand card opening brand website in new tab",
+      "acceptanceCriteria": [
+        "Each brand card links to the brand's official website",
+        "Links open in a new browser tab when clicked",
+        "URLs point to actual brand websites (e.g., santacruzskateboards.com, element.com)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BrandCard.tsx",
+          "operation": "modify",
+          "description": "Add clickable link or button to brand card that opens the brand's official website URL in a new tab using target='_blank' and rel='noopener noreferrer' attributes"
+        },
+        {
+          "path": "frontend/src/data/brands.ts",
+          "operation": "modify",
+          "description": "Ensure each brand entry includes the correct official website URL (e.g., https://www.santacruzskateboards.com, https://www.element.com) for all listed brands"
+        }
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "summary": "Add random brand discovery button at bottom opening random brand website in new tab",
+      "acceptanceCriteria": [
+        "Button is positioned at the bottom of the brand directory",
+        "Clicking the button selects a random brand from the displayed list",
+        "Random brand's website opens in a new tab",
+        "Each click can select a different random brand"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/BrandDirectoryPage.tsx",
+          "operation": "modify",
+          "description": "Add 'Discover Random Brand' button at the bottom of the page that selects a random brand from the brand data array and opens its URL in a new tab on each click"
+        }
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "summary": "Remove category filter functionality from UI",
+      "acceptanceCriteria": [
+        "Category filter buttons (All, Clothes, Trucks, Wheels, Decks) are removed from the UI",
+        "CategoryFilter component is no longer rendered"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CategoryFilter.tsx",
+          "operation": "delete",
+          "description": "Remove CategoryFilter component file as category filtering is no longer applicable to brand directory concept"
+        },
+        {
+          "path": "frontend/src/pages/BrandDirectoryPage.tsx",
+          "operation": "modify",
+          "description": "Ensure CategoryFilter component is not imported or rendered in the brand directory page"
+        }
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "summary": "Remove external API integration and product fetching logic",
+      "acceptanceCriteria": [
+        "useQueries hook no longer fetches from skateshopApi service",
+        "External API calls to Santa Cruz, Route One, and Thrasher are removed",
+        "Sample product data is replaced with static brand data"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useQueries.ts",
+          "operation": "delete",
+          "description": "Remove useQueries hook file as brand directory no longer requires product fetching from external APIs"
+        },
+        {
+          "path": "frontend/src/services/skateshopApi.ts",
+          "operation": "delete",
+          "description": "Remove skateshopApi service file as external API integration for skate shop products is no longer needed"
+        },
+        {
+          "path": "frontend/src/data/sampleProducts.ts",
+          "operation": "delete",
+          "description": "Remove sample products data file as product data is replaced with static brand information"
+        },
+        {
+          "path": "frontend/src/types/product.ts",
+          "operation": "delete",
+          "description": "Remove product type definition file as brand directory uses Brand type instead"
+        },
+        {
+          "path": "frontend/src/pages/BrandDirectoryPage.tsx",
+          "operation": "modify",
+          "description": "Remove all references to useQueries, skateshopApi, and product-related imports, using static brand data instead"
+        }
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "summary": "Update header to reflect brand directory purpose",
+      "acceptanceCriteria": [
+        "Header title and tagline reflect brand directory concept",
+        "Maintains skateboarding-inspired visual theme"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Update header title from 'Skate Deals' to brand directory focused title and update tagline to reflect brand discovery purpose while maintaining skateboarding-inspired visual theme and hero background image from frontend/public/assets/generated/hero-skate.dim_1200x400.png"
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update HTML page title from 'Skate Deal Finder' to reflect brand directory concept"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Replace ProductListingPage import and rendering with BrandDirectoryPage component to wire the new brand directory page into the application"
+        },
+        {
+          "path": "frontend/src/pages/ProductListingPage.tsx",
+          "operation": "delete",
+          "description": "Remove ProductListingPage component file as it is replaced by BrandDirectoryPage"
+        },
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "delete",
+          "description": "Remove ProductCard component file as it is replaced by BrandCard component"
+        }
+      ]
+    }
+  ]
+}

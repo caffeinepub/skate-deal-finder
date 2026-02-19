@@ -1,0 +1,149 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-19T23:41:36.522Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 7,
+    "implemented": 7,
+    "items": [
+      {
+        "id": "REQ-15",
+        "summary": "Replace product listing with brand directory that displays popular skateboarding brands (Santa Cruz, Route One, Thrasher, Element, Baker, Zero, Primitive, and others) as cards in a grid layout",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/data/brands.ts",
+          "frontend/src/types/brand.ts",
+          "frontend/src/components/BrandCard.tsx",
+          "frontend/src/pages/BrandDirectoryPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/data/brands.ts",
+          "frontend/src/types/brand.ts",
+          "frontend/src/components/BrandCard.tsx",
+          "frontend/src/pages/BrandDirectoryPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-16",
+        "summary": "Display brand name and a small description on each brand card explaining what the brand stands for and what they mainly do",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/BrandCard.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/BrandCard.tsx"
+        ]
+      },
+      {
+        "id": "REQ-17",
+        "summary": "Add clickable link to each brand card that opens the brand's official website in a new tab",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/BrandCard.tsx",
+          "frontend/src/data/brands.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/BrandCard.tsx",
+          "frontend/src/data/brands.ts"
+        ]
+      },
+      {
+        "id": "REQ-18",
+        "summary": "Add a 'Discover Random Brand' button at the bottom of the page that opens a random skateboarding brand's website in a new tab on each click",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/BrandDirectoryPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/BrandDirectoryPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-19",
+        "summary": "Remove category filter functionality as it no longer applies to brand directory concept",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/CategoryFilter.tsx",
+          "frontend/src/pages/BrandDirectoryPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/CategoryFilter.tsx",
+          "frontend/src/pages/BrandDirectoryPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-20",
+        "summary": "Remove backend product fetching logic and external skate shop API integration as brand directory does not require product data",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/hooks/useQueries.ts",
+          "frontend/src/services/skateshopApi.ts",
+          "frontend/src/data/sampleProducts.ts",
+          "frontend/src/types/product.ts",
+          "frontend/src/pages/BrandDirectoryPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/hooks/useQueries.ts",
+          "frontend/src/services/skateshopApi.ts",
+          "frontend/src/data/sampleProducts.ts",
+          "frontend/src/types/product.ts",
+          "frontend/src/pages/BrandDirectoryPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-21",
+        "summary": "Update header to reflect brand directory purpose instead of deal finder",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Header.tsx",
+          "frontend/index.html",
+          "frontend/src/App.tsx",
+          "frontend/src/pages/ProductListingPage.tsx",
+          "frontend/src/components/ProductCard.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Header.tsx",
+          "frontend/index.html",
+          "frontend/src/App.tsx",
+          "frontend/src/pages/ProductListingPage.tsx",
+          "frontend/src/components/ProductCard.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/main.mo",
+    "backend/migration.mo",
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/BrandCard.tsx",
+    "frontend/src/components/CategoryFilter.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/Header.tsx",
+    "frontend/src/components/ProductCard.tsx",
+    "frontend/src/data/brands.ts",
+    "frontend/src/data/sampleProducts.ts",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/pages/BrandDirectoryPage.tsx",
+    "frontend/src/pages/ProductListingPage.tsx",
+    "frontend/src/services/skateshopApi.ts",
+    "frontend/src/types/brand.ts",
+    "frontend/src/types/product.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

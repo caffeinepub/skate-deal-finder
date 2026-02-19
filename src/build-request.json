@@ -1,0 +1,156 @@
+{
+  "kind": "build_request",
+  "title": "Transform deal finder into brand directory with random discovery button",
+  "projectName": "Skate Brand Directory",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-15",
+      "text": "Replace product listing with brand directory that displays popular skateboarding brands (Santa Cruz, Route One, Thrasher, Element, Baker, Zero, Primitive, and others) as cards in a grid layout",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5",
+          "msg-6",
+          "msg-7"
+        ],
+        "quotes": [
+          "how about it's a website link to each main skater brands website",
+          "each popular brand should be a card",
+          "that list of brands looks great!"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Brand cards replace product cards in the main grid layout",
+        "Grid displays brands including Santa Cruz, Route One, Thrasher, Element, Baker, Zero, and Primitive",
+        "Cards use the existing skateboarding-inspired visual theme"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "Display brand name and a small description on each brand card explaining what the brand stands for and what they mainly do",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "each popular brand should be a card with a small description underneath the name about what they stand for and what they mainly do"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each brand card shows the brand name prominently",
+        "Description appears underneath the brand name",
+        "Description explains the brand's identity and main focus areas"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Add clickable link to each brand card that opens the brand's official website in a new tab",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5",
+          "msg-7"
+        ],
+        "quotes": [
+          "it's a website link to each main skater brands website",
+          "the button should open in a new tab"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each brand card links to the brand's official website",
+        "Links open in a new browser tab when clicked",
+        "URLs point to actual brand websites (e.g., santacruzskateboards.com, element.com)"
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Add a 'Discover Random Brand' button at the bottom of the page that opens a random skateboarding brand's website in a new tab on each click",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5",
+          "msg-7"
+        ],
+        "quotes": [
+          "at the bottom there's a button that takes the user to a random skating brand website",
+          "the button should open in a new tab each click"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Button is positioned at the bottom of the brand directory",
+        "Clicking the button selects a random brand from the displayed list",
+        "Random brand's website opens in a new tab",
+        "Each click can select a different random brand"
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "text": "Remove category filter functionality as it no longer applies to brand directory concept",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "I don't think I'm liking this idea... how about. sorry for the switch up"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Category filter buttons (All, Clothes, Trucks, Wheels, Decks) are removed from the UI",
+        "CategoryFilter component is no longer rendered"
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Remove backend product fetching logic and external skate shop API integration as brand directory does not require product data",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "I don't think I'm liking this idea... how about. sorry for the switch up"
+        ]
+      },
+      "acceptanceCriteria": [
+        "useQueries hook no longer fetches from skateshopApi service",
+        "External API calls to Santa Cruz, Route One, and Thrasher are removed",
+        "Sample product data is replaced with static brand data"
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "text": "Update header to reflect brand directory purpose instead of deal finder",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "how about it's a website link to each main skater brands website"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Header title and tagline reflect brand directory concept",
+        "Maintains skateboarding-inspired visual theme"
+      ]
+    }
+  ],
+  "constraints": [
+    "Maintain the existing skateboarding-inspired visual theme with bold colors and street-style typography",
+    "Keep frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, and frontend/src/components/ui as read-only"
+  ],
+  "nonGoals": [
+    "Product listing or shopping cart functionality",
+    "Deal finding or price comparison features",
+    "Category filtering by product type",
+    "External API integration for live product data",
+    "User authentication or saved preferences"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

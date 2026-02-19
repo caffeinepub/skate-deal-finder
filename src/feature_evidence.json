@@ -1,0 +1,144 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-replace-product-listing-with-brand-directory-that-displays-popular-skateboarding-brands-santa-cruz-route-one-thrasher-element-baker-zero-primitive-and-others-as-cards-in-a-grid-layout",
+      "featureTitle": "Replace product listing with brand directory that displays popular skateboarding brands (Santa Cruz, Route One, Thrasher, Element, Baker, Zero, Primitive, and others) as cards in a grid layout",
+      "files": [
+        "frontend/src/components/BrandCard.tsx",
+        "frontend/src/data/brands.ts",
+        "frontend/src/pages/BrandDirectoryPage.tsx",
+        "frontend/src/types/brand.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-15"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-display-brand-name-and-a-small-description-on-each-brand-card-explaining-what-the-brand-stands-for-and-what-they-mainly-do",
+      "featureTitle": "Display brand name and a small description on each brand card explaining what the brand stands for and what they mainly do",
+      "files": [
+        "frontend/src/components/BrandCard.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-clickable-link-to-each-brand-card-that-opens-the-brand-s-official-website-in-a-new-tab",
+      "featureTitle": "Add clickable link to each brand card that opens the brand's official website in a new tab",
+      "files": [
+        "frontend/src/components/BrandCard.tsx",
+        "frontend/src/data/brands.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-discover-random-brand-button-at-the-bottom-of-the-page-that-opens-a-random-skateboarding-brand-s-website-in-a-new-tab-on-each-click",
+      "featureTitle": "Add a 'Discover Random Brand' button at the bottom of the page that opens a random skateboarding brand's website in a new tab on each click",
+      "files": [
+        "frontend/src/pages/BrandDirectoryPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-18"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-remove-category-filter-functionality-as-it-no-longer-applies-to-brand-directory-concept",
+      "featureTitle": "Remove category filter functionality as it no longer applies to brand directory concept",
+      "files": [
+        "frontend/src/components/CategoryFilter.tsx",
+        "frontend/src/pages/BrandDirectoryPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-remove-backend-product-fetching-logic-and-external-skate-shop-api-integration-as-brand-directory-does-not-require-product-data",
+      "featureTitle": "Remove backend product fetching logic and external skate shop API integration as brand directory does not require product data",
+      "files": [
+        "frontend/src/data/sampleProducts.ts",
+        "frontend/src/hooks/useQueries.ts",
+        "frontend/src/pages/BrandDirectoryPage.tsx",
+        "frontend/src/services/skateshopApi.ts",
+        "frontend/src/types/product.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-20"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-header-to-reflect-brand-directory-purpose-instead-of-deal-finder",
+      "featureTitle": "Update header to reflect brand directory purpose instead of deal finder",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/App.tsx",
+        "frontend/src/components/Header.tsx",
+        "frontend/src/components/ProductCard.tsx",
+        "frontend/src/pages/ProductListingPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-21"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

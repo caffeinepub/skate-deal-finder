@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 9,
+  "summary": "Skate brand directory website that displays popular skateboarding brands as cards with descriptions, website links, and a random brand discovery button",
+  "architectural_notes": [
+    "Display brand data as static content with brand names, descriptions, and website URLs",
+    "Random brand button selects from full brand list and opens in new tab"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-product-listing-page-that-displays-all-skating-products-in-a-grid-layout-with-product-image-name-original-price-crossed-out-discounted-price-and-discount-percentage-badge",
+      "title": "Create a product listing page that displays all skating products in a grid layout with product image, name, original price (crossed out), discounted price, and discount percentage badge",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-category-filter-buttons-or-tabs-all-clothes-trucks-wheels-decks-that-filter-the-product-display-when-clicked",
+      "title": "Add category filter buttons or tabs (All, Clothes, Trucks, Wheels, Decks) that filter the product display when clicked",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-the-app-with-a-creative-skateboarding-inspired-visual-theme-that-uses-bold-colors-street-style-typography-and-dynamic-layouts-that-reflect-skate-culture-apply-this-theme-consistently-across-all-pages-and-components",
+      "title": "Design the app with a creative, skateboarding-inspired visual theme that uses bold colors, street-style typography, and dynamic layouts that reflect skate culture; apply this theme consistently across all pages and components",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-generated-images-as-static-assets-in-frontend-public-assets-generated-for-any-product-placeholder-images-or-branding-elements",
+      "title": "Render generated images as static assets in frontend/public/assets/generated for any product placeholder images or branding elements",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-frontend-service-module-that-fetches-live-product-data-from-public-apis-feeds-of-major-skate-shops-prioritizing-santa-cruz-route-one-and-thrasher-with-fallback-to-other-skateboarding-retailers",
+      "title": "Create a frontend service module that fetches live product data from public APIs/feeds of major skate shops, prioritizing Santa Cruz, Route One, and Thrasher, with fallback to other skateboarding retailers",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-usequeries-hook-to-fetch-products-from-the-external-api-service-instead-of-the-backend-triggering-fresh-data-retrieval-on-each-page-visit",
+      "title": "Update useQueries hook to fetch products from the external API service instead of the backend, triggering fresh data retrieval on each page visit",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-fallback-mechanism-that-displays-sample-skating-products-when-external-feeds-are-unavailable-or-slow-to-respond-ensuring-the-app-always-shows-content",
+      "title": "Implement fallback mechanism that displays sample skating products when external feeds are unavailable or slow to respond, ensuring the app always shows content",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-productcard-component-to-display-real-product-images-from-external-feeds-with-fallback-to-generated-placeholder-images-when-product-images-are-unavailable",
+      "title": "Update ProductCard component to display real product images from external feeds, with fallback to generated placeholder images when product images are unavailable",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-visual-indicators-on-productcard-to-show-which-skate-shop-each-deal-is-from-displaying-shop-name-logo-alongside-product-information",
+      "title": "Add visual indicators on ProductCard to show which skate shop each deal is from, displaying shop name/logo alongside product information",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-view-deal-button-to-each-productcard-component-that-opens-the-product-s-shop-url-in-a-new-tab-when-clicked",
+      "title": "Add a 'View Deal' button to each ProductCard component that opens the product's shop URL in a new tab when clicked",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-product-description-text-beneath-the-product-image-on-each-productcard-showing-the-product-s-summary-or-description-field",
+      "title": "Display product description text beneath the product image on each ProductCard, showing the product's summary or description field",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-product-listing-with-brand-directory-that-displays-popular-skateboarding-brands-santa-cruz-route-one-thrasher-element-baker-zero-primitive-and-others-as-cards-in-a-grid-layout",
+      "title": "Replace product listing with brand directory that displays popular skateboarding brands (Santa Cruz, Route One, Thrasher, Element, Baker, Zero, Primitive, and others) as cards in a grid layout",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-brand-name-and-a-small-description-on-each-brand-card-explaining-what-the-brand-stands-for-and-what-they-mainly-do",
+      "title": "Display brand name and a small description on each brand card explaining what the brand stands for and what they mainly do",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-clickable-link-to-each-brand-card-that-opens-the-brand-s-official-website-in-a-new-tab",
+      "title": "Add clickable link to each brand card that opens the brand's official website in a new tab",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-discover-random-brand-button-at-the-bottom-of-the-page-that-opens-a-random-skateboarding-brand-s-website-in-a-new-tab-on-each-click",
+      "title": "Add a 'Discover Random Brand' button at the bottom of the page that opens a random skateboarding brand's website in a new tab on each click",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-category-filter-functionality-as-it-no-longer-applies-to-brand-directory-concept",
+      "title": "Remove category filter functionality as it no longer applies to brand directory concept",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-backend-product-fetching-logic-and-external-skate-shop-api-integration-as-brand-directory-does-not-require-product-data",
+      "title": "Remove backend product fetching logic and external skate shop API integration as brand directory does not require product data",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-header-to-reflect-brand-directory-purpose-instead-of-deal-finder",
+      "title": "Update header to reflect brand directory purpose instead of deal finder",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-13",
+      "summary": "Display popular skate brands (Santa Cruz, Route One, Thrasher, Element, Baker, Zero, Primitive, etc.) as cards",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Show brand name and small description about what they stand for and what they mainly do on each card",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Add website links to each brand card that open in a new tab",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Add 'Discover Random Brand' button at the bottom that opens a random brand's website in a new tab",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Skate Deal Finder",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
